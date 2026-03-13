@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EcoStore - E-commerce Application
 
 ## 📖 À quoi sert ce projet ?
@@ -24,7 +25,7 @@ Avant de commencer, assurez-vous d'avoir installé les outils suivants :
 
 **Étape A : Récupérer le projet**
 ```bash
-git clone <votre-repo-url>
+git clone <https://github.com/amiiineeee/EcoF_A.git >
 cd EcoF
 ```
 
@@ -223,3 +224,6 @@ Ce projet est sous licence MIT.
 ## 👨‍💻 Auteur
 
 Développé pour EcoStore.
+=======
+# EcoF_A
+>>>>>>> 1c22c7904f2833e763b829887e452101f6f1297d
